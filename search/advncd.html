@@ -1,0 +1,104 @@
+<!--3! 
+    Advanced search {
+        find pages with
+            - all these words
+            - this exact word or phrase
+            - any of these words
+            - none of these words 
+    }
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title> Advanced search </title>
+        <style>
+            body {
+                background-color: #1b1c21;
+                font-family: 'Montserrat', sans-serif;
+            }
+
+            .title {
+                color: rgb(175, 101, 82);
+                font-family: Arial, sans-serif;
+                font-weight: normal;
+                margin: 0px 20px 20px 0px;
+            }
+
+            .title-line {
+                border: none;
+                height: 1px;
+                background-color: rgb(105, 105, 105);
+            }
+
+            .Oheading {
+                color:white;
+                font-size:medium;
+                margin:35px 0 0 0;
+            }
+
+            .filters {
+                display: flex;
+                color: rgb(150, 150, 150);
+                margin: 10px;
+            }
+            .filters input[type=text] {
+                color:white;
+                background-color: rgb(17, 17, 17);
+                border:0.5px solid rgb(121, 121, 121);
+                outline:none;
+                position: absolute;
+                left: 250px;
+                width: 400px;
+                padding:2px 1px 1px 1px;
+            }
+
+            .filters input[type=submit] {
+                box-sizing: border-box;
+                border-radius:5px;
+                padding: 10px;
+                background-color: rgb(52, 135, 190);
+                color: rgb(0, 0, 0);
+                border: none;
+                position:absolute;
+                left:530px;
+            }
+
+            .pages {
+                position:absolute;
+                right:10px;
+            }
+
+            .pages input[type=submit] {
+                margin: 10px;
+                box-sizing: border-box;
+                border-radius:5px;
+                padding: 10px;
+                background-color: rgb(43, 42, 42);
+                color: rgb(172, 170, 168);
+                outline: none;
+                border: none;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="pages">
+            <form action="index.html">
+                <input type="submit" value="Normal Search">
+            </form>
+        </div>
+        <br>
+        <h2 class="title">Advanced Search </h2>
+        <hr class="title-line">
+        <div class="Oheading"> Find pages with... </div>
+        <div class="filters">
+            <form action="https://www.google.com/search" method="GET">
+                all these words:                <input type="text" name="as_q"><br><br>
+                this exact word or phrase:      <input type="text" name="as_epq"><br><br>
+                any of these words:             <input type="text" name="as_oq"><br><br>
+                none of these words:            <input type="text" name="as_eq"><br><br>
+                <input type="submit" value="Advanced Search">
+            </form>
+        </div>
+    </body>
+</html>
